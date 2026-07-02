@@ -1,0 +1,9 @@
+
+streamlit
+pandas
+pymupdf
+spacy
+python-dotenv
+chromadb
+sentence-transformers
+openai
